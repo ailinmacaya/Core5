@@ -1,0 +1,170 @@
+*{
+    padding: 0;
+    
+}
+
+.nav-v2{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    height: 80px;
+    border: 1px solid black ;
+    background-color: rgba(87, 96, 128, 0.507) ;
+    color: white;
+}
+.espacio-reservado-izquierda{
+    width: 50%;
+}
+.espacio-reservado-derecha{
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.espacio-reservado-derecha *:hover {
+cursor: pointer;
+}
+.espacio-reservado-izquierda *:hover {
+cursor: pointer;
+}
+
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+
+}
+
+.list-in-nav{
+    list-style: none;
+}
+
+ nav *{
+    font-size: 25px;
+ }
+ nav a {
+    text-decoration: none;
+}
+
+ /*hover signifca que aplica estilo al colocar el cursor encima*/
+ nav:hover *{ 
+    cursor: pointer; /*coloca manito al pasar encima*/
+ }
+
+
+
+.tu_header {
+    position: relative;
+    height: 220px;
+
+}
+.user-photo {
+    width: 250px;       
+    height: 250px;
+    border-radius: 50%;
+   position: absolute;
+  top: 60  px;
+  left: 50px;
+  margin-top: 20px;
+
+}
+
+
+.top-nav {
+    height: 150px;
+    background-color: #00a2ff;
+    position: absolute;
+    top: 0; 
+    left: 0;
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.tu_content {
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+.user-photo {
+    width: 250px;
+    height: 250px;
+    border: solid 7px white;
+}
+
+
+.contenedor-de-columnas{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.contenedor-columna-de-izquierda{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+  
+    
+}
+.contenedor-columna-de-derecha{
+    width:40%;
+    
+}
+.contenedor-education{
+    padding-left: 30px;
+}
+.solicitud-de-conexion {
+height: 30%;
+border-bottom: solid 1px black;
+}
+
+.contenedor-de-conexiones{
+height: 70%;
+}
+
+.avatar{
+    width: 50px;
+}
+.solicitud-1{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.solicitud-2{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding-top: 10px;
+}
+.accion {
+    width: 33px;
+    border-radius: 50%;
+}
+
+.user{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.border-avatar{
+    border-radius: 50%;
+    border: 2px solid pink;
+}
+
+
+.button-in-nav{
+    padding: 15px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    background-color: rgb(49, 126, 214);
+    color: white;
+}
